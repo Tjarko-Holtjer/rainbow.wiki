@@ -1,0 +1,1 @@
+In what is Rainbow different from for Example Second Life viewer itself!
